@@ -11,7 +11,6 @@ jobs:
         include:
           - { php: '8.2', laravel: '12.*', testbench: '10.*', pulse: '1.8.*' }
           - { php: '8.3', laravel: '12.*', testbench: '10.*', pulse: '1.*' }
-          - { php: '8.3', laravel: '13.*', testbench: '11.*', pulse: '1.*' }
           - { php: '8.4', laravel: '13.*', testbench: '11.*', pulse: '1.*' }
           - { php: '8.4', laravel: '13.*', testbench: '11.*', pulse: '1.*', without_livewire: true }
     name: PHP ${{ matrix.php }} · Laravel ${{ matrix.laravel }} · Pulse ${{ matrix.pulse }}${{ matrix.without_livewire && ' · without Livewire' || '' }}
