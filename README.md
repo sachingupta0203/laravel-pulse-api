@@ -1,6 +1,6 @@
 # sachingupta0203/pulse-api
 
-[![Tests](https://github.com/sachingupta0203/pulse-api/actions/workflows/tests.yml/badge.svg)](https://github.com/sachingupta0203/pulse-api/actions/workflows/tests.yml)
+[![Tests](https://github.com/sachingupta0203/laravel-pulse-api/actions/workflows/tests.yml/badge.svg)](https://github.com/sachingupta0203/laravel-pulse-api/actions/workflows/tests.yml)
 [![Latest Version](https://img.shields.io/packagist/v/sachingupta0203/pulse-api.svg)](https://packagist.org/packages/sachingupta0203/pulse-api)
 [![Total Downloads](https://img.shields.io/packagist/dt/sachingupta0203/pulse-api.svg)](https://packagist.org/packages/sachingupta0203/pulse-api)
 [![PHP Version](https://img.shields.io/packagist/dependency-v/sachingupta0203/pulse-api/php.svg)](https://packagist.org/packages/sachingupta0203/pulse-api)

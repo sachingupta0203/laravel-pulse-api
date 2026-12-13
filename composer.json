@@ -55,9 +55,9 @@
     },
     "minimum-stability": "dev",
     "prefer-stable": true,
-    "homepage": "https://github.com/sachingupta0203/pulse-api",
+    "homepage": "https://github.com/sachingupta0203/laravel-pulse-api",
     "support": {
-        "issues": "https://github.com/sachingupta0203/pulse-api/issues",
-        "source": "https://github.com/sachingupta0203/pulse-api"
+        "issues": "https://github.com/sachingupta0203/laravel-pulse-api/issues",
+        "source": "https://github.com/sachingupta0203/laravel-pulse-api"
     }
 }
