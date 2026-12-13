@@ -26,8 +26,12 @@ jobs:
         run: |
           composer require --no-update "illuminate/support:${{ matrix.laravel }}" "laravel/pulse:${{ matrix.pulse }}"
           composer require --no-update --dev "orchestra/testbench:${{ matrix.testbench }}"
+          # Composer 2.9 refuses versions with security advisories by default. That
+          # blocks resolving dev tools (Pest/PHPUnit) for some matrix rows; it never
+          # affects apps installing this package, which have their own policy.
+          composer config audit.block-insecure false
           if [ "${{ matrix.without_livewire }}" = "true" ]; then
-            composer config replace.livewire/livewire '*'
+            php -r '$c = json_decode(file_get_contents("composer.json"), true); $c["replace"] = ["livewire/livewire" => "*"]; file_put_contents("composer.json", json_encode($c, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES));'
           fi
           composer update --prefer-dist --no-interaction -W
       - name: Code style
