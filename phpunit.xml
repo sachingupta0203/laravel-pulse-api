@@ -20,6 +20,11 @@
             <directory>tests/Sanctum</directory>
         </testsuite>
     </testsuites>
+    <php>
+        <!-- Newer PHP versions deprecate things inside Laravel itself (e.g. SessionHandlerInterface::create_sid).
+             Those are not this package's to fix and must not fail the suite. -->
+        <ini name="error_reporting" value="E_ALL &amp; ~E_DEPRECATED"/>
+    </php>
     <source>
         <include>
             <directory>src</directory>

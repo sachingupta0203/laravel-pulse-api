@@ -9,11 +9,11 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { php: '8.2', laravel: '12.*', testbench: '10.*', pest: '3.*', pulse: '1.8.*' }
-          - { php: '8.3', laravel: '12.*', testbench: '10.*', pest: '3.*', pulse: '1.*' }
-          - { php: '8.3', laravel: '13.*', testbench: '11.*', pest: '4.*', pulse: '1.*' }
-          - { php: '8.4', laravel: '13.*', testbench: '11.*', pest: '4.*', pulse: '1.*' }
-          - { php: '8.4', laravel: '13.*', testbench: '11.*', pest: '4.*', pulse: '1.*', without_livewire: true }
+          - { php: '8.2', laravel: '12.*', testbench: '10.*', pulse: '1.8.*' }
+          - { php: '8.3', laravel: '12.*', testbench: '10.*', pulse: '1.*' }
+          - { php: '8.3', laravel: '13.*', testbench: '11.*', pulse: '1.*' }
+          - { php: '8.4', laravel: '13.*', testbench: '11.*', pulse: '1.*' }
+          - { php: '8.4', laravel: '13.*', testbench: '11.*', pulse: '1.*', without_livewire: true }
     name: PHP ${{ matrix.php }} · Laravel ${{ matrix.laravel }} · Pulse ${{ matrix.pulse }}${{ matrix.without_livewire && ' · without Livewire' || '' }}
     steps:
       - uses: actions/checkout@v4
@@ -25,7 +25,7 @@ jobs:
       - name: Install dependencies
         run: |
           composer require --no-update "illuminate/support:${{ matrix.laravel }}" "laravel/pulse:${{ matrix.pulse }}"
-          composer require --no-update --dev "orchestra/testbench:${{ matrix.testbench }}" "pestphp/pest:${{ matrix.pest }}" "pestphp/pest-plugin-laravel:${{ matrix.pest }}"
+          composer require --no-update --dev "orchestra/testbench:${{ matrix.testbench }}"
           if [ "${{ matrix.without_livewire }}" = "true" ]; then
             composer config replace.livewire/livewire '*'
           fi
