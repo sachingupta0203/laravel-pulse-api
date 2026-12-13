@@ -28,6 +28,21 @@ so it shows exactly the same numbers as the dashboard. No new tables, no raw SQL
 - PHP 8.2+, Laravel 12 or 13, Pulse 1.8+
 - Tested with Pest: 102 tests, also with Livewire removed (Laravel 12 + 13, Pulse 1.8.1 + 1.12.0)
 
+## Screenshots
+
+These come from an example React dashboard that reads only this package's endpoints, with demo data.
+
+| Queues, cache and slow requests | Slow queries, jobs and outgoing requests |
+|---|---|
+| ![Queues, cache and slow requests cards](art/queues-cache-requests.png) | ![Slow queries, slow jobs and slow outgoing requests cards](art/slow-queries-jobs.png) |
+
+<details>
+<summary>Light mode</summary>
+
+![The same dashboard in light mode](art/light-mode.png)
+
+</details>
+
 ## Endpoints
 
 All endpoints are `GET`, live under `/api/pulse/v1`, and accept `?period=`:
