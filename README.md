@@ -1,5 +1,23 @@
 # sachingupta0203/pulse-api
 
+[![Tests](https://github.com/sachingupta0203/pulse-api/actions/workflows/tests.yml/badge.svg)](https://github.com/sachingupta0203/pulse-api/actions/workflows/tests.yml)
+[![Latest Version](https://img.shields.io/packagist/v/sachingupta0203/pulse-api.svg)](https://packagist.org/packages/sachingupta0203/pulse-api)
+[![Total Downloads](https://img.shields.io/packagist/dt/sachingupta0203/pulse-api.svg)](https://packagist.org/packages/sachingupta0203/pulse-api)
+[![PHP Version](https://img.shields.io/packagist/dependency-v/sachingupta0203/pulse-api/php.svg)](https://packagist.org/packages/sachingupta0203/pulse-api)
+[![License](https://img.shields.io/packagist/l/sachingupta0203/pulse-api.svg)](LICENSE.md)
+
+**Build your own Laravel Pulse dashboard.** One `composer require` gives you 11 JSON endpoints
+with the same numbers as Pulse's cards, protected by Sanctum, ready for React, Vue or a mobile app.
+
+```bash
+composer require sachingupta0203/pulse-api
+curl -H "Authorization: Bearer $TOKEN" https://your-app.test/api/pulse/v1/dashboard?period=24h
+```
+
+![A React dashboard built on pulse-api](art/dashboard.png)
+
+*A React dashboard reading these endpoints (servers, application usage, exceptions, and more below the fold).*
+
 A read-only JSON API for every [Laravel Pulse](https://pulse.laravel.com) dashboard card,
 so you can build your own frontend (React, Vue, mobile…) instead of Pulse's Livewire views.
 
